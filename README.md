@@ -21,7 +21,7 @@ A responsive internship listing website that helps students explore internship o
 2. Open index.html in your browser.
 
 ## Live Website
-Paste your GitHub Pages URL here.
+https://santhoshv7522-star.github.io/responsive-internship-board/
 
 ## Author
 Santhosh V
